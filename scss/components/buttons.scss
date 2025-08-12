@@ -1,0 +1,25 @@
+// ----- BUTTONS ----- //
+.btn {
+    @apply inline-block cursor-pointer align-middle border border-transparent border-solid rounded-[4.375rem] text-md font-sans font-bold py-[0.813rem] px-[1.375rem] text-[1.125rem] leading-[1.5] text-center;
+    transition: color .15s ease-in-out,background-color .15s ease-in-out,border-color .15s ease-in-out,box-shadow .15s ease-in-out;
+    svg {
+        path {
+            transition: .15s;
+        }
+    }
+    &--secondary {
+        @apply bg-secondary text-primary hover:bg-primary hover:text-white;
+        &:hover {
+            svg {
+                path {
+                    fill: #fff;
+                }
+            }
+        }
+    }
+    &--grey {
+        @apply bg-grey text-white hover:bg-text;
+    }
+}
+// ----- /BUTTONS ----- //
+// 

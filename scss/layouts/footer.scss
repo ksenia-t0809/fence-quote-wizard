@@ -1,0 +1,59 @@
+// ----- FOOTER ----- //
+.footer {
+    @apply pt-[1.6rem] text-text md:pt-[1.25rem];
+    .footer-head {
+        @apply md:border-b-[1px] md:border-solid md:border-grey_100 md:pb-[0.75rem] md:mb-6;
+    }
+    .footer-logo {
+        @apply w-[10.938rem] block mb-[0.625rem] md:mb-0;
+    }
+    .footer-nav {
+        @apply lg:pt-3;
+    }
+    .footer-menu {
+        @apply flex flex-wrap gap-x-8 gap-y-2 md:gap-x-[3.125rem];
+        li {
+            @apply flex-[0_0_auto];
+        }
+        .menu-link {
+            @apply text-[0.875rem] leading-[1.063rem] block mb-[0.875rem] tracking-[-0.2px] lg:text-base;
+        }
+        .h5 {
+            @apply mb-2 lg:mb-5;
+        }
+        a {
+            @apply hover:text-secondary;
+        }
+    }
+    .footer-social {
+        @apply flex items-center justify-center gap-x-[2.125rem] mt-4 mb-6 md:mt-0;
+        a {
+            &:hover {
+                svg {
+                    path {
+                        @apply fill-secondary;
+                    }
+                }
+            }
+            svg {
+                path {
+                    transition: 0.4s;
+                }
+            } 
+        }
+    }
+    p {
+        @apply text-[0.875rem] leading-[1.063rem] tracking-[-0.2px] lg:text-base;
+    }
+    .copyright {
+        @apply border-t-[1px] border-solid border-grey_100 py-[0.75rem] lg:mt-[6rem] relative;
+        p {
+            @apply text-grey lg:text-text;
+        }
+    }
+    .container {
+        @apply lg:max-w-full lg:px-[3.188rem];
+    }
+}
+// ----- /FOOTER ----- //
+// 

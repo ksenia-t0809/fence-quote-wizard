@@ -1,0 +1,18 @@
+$breakpoints: (
+  'xxl':  ( max-width:  1599px ),
+  'xl': ( max-width:  1439px ),
+  'lg':  ( max-width: 1199px ),
+  'md':  ( max-width: 1023px ),
+  'sm':  ( max-width: 991px ),
+  'xs':  ( max-width: 767px ),
+  'xxs':  ( max-width: 575px )
+) !default;
+
+// ------ Grid ------ //
+$container-max-widths: (
+  sm: 540px,
+  md: 720px,
+  lg: 960px,
+  xl: 1140px,
+  xxl: 1295px
+);

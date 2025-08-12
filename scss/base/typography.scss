@@ -1,0 +1,33 @@
+// ----- TYPOGRAPHY ----- //
+p {
+  @apply mb-4;
+}
+h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6 {
+  @apply font-sans;
+}
+h1, .h1 {
+  @apply font-black text-text leading-[2.25rem] tracking-[-0.5px] text-xl lg:text-2xl mb-6 lg:tracking-[0];
+}
+h2, .h2 {
+  @apply font-black text-text text-[1.75rem] lg:text-3xl lg:tracking-[1.3px];
+}
+h3, .h3 {
+  @apply text-lg lg:text-xl font-bold text-text lg:tracking-[0.3px];
+}
+h4, .h4 {
+  @apply text-lg text-text font-bold;
+}
+h5 {
+  @apply text-base md:text-lg font-bold tracking-[-0.2px];
+}
+.h5 {
+  @apply text-base font-bold leading-[1.188rem] md:text-md tracking-[-0.2px];
+}
+h6 {
+  @apply uppercase text-base tracking-[-0.2px] lg:leading-[1.125rem];
+}
+.lead {
+  @apply lg:text-[1.125rem] lg:leading-[1.5rem] font-medium;
+}
+// ----- /TYPOGRAPHY ----- //
+// 

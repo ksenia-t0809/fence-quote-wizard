@@ -1,0 +1,62 @@
+// ----- PLANS CARD ----- //
+.plans-card {
+    @apply rounded-[1.625rem] py-8 px-[0.75rem] md:px-6 md:w-[50%] lg:w-[26.438rem] lg:px-[1.5rem] lg:pr-9 md:min-h-[32.875rem] md:flex md:flex-col;
+    background: linear-gradient(344.73deg, #F0F0F0 2.79%, #F7F7F7 101.64%);
+    box-shadow: 0px 13.2549px 44.183px rgba(0, 0, 0, 0.05);
+    h3 {
+        @apply capitalize text-[1.75rem] leading-[2.125rem] mb-1 lg:text-[2rem] lg:leading-[2.375rem] lg:mb-2;
+    }
+    p {
+        @apply leading-[1.188rem] tracking-[-0.2px];
+    }
+    .card-title {
+        @apply min-h-[5rem] mb-[1.75rem] lg:mb-[1.6rem] lg:min-h-[5.688rem];
+    }
+    ul {
+        @apply mb-6;
+        &:last-of-type {
+            @apply mb-0 md:mb-[2rem];
+        }
+        li {
+            @apply pl-8 relative text-text tracking-[-0.2px] leading-[1.188rem] pr-8 mb-[1.063rem] lg:pr-0 lg:mr-[-1rem];
+            &:last-child {
+                @apply mb-0;
+            }
+            &::before {
+                content: '';
+                background-image: url("data:image/svg+xml,%3Csvg width='25' height='26' viewBox='0 0 25 26' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cg filter='url(%23filter0_d_215_450)'%3E%3Cg clip-path='url(%23clip0_215_450)'%3E%3Ccircle cx='12.5' cy='12' r='9.375' fill='%2316DB93' stroke='%2316DB93' stroke-width='1.25'/%3E%3C/g%3E%3C/g%3E%3Cpath d='M18.0917 8.00822C18.0142 7.93011 17.9221 7.86811 17.8205 7.82581C17.719 7.7835 17.61 7.76172 17.5 7.76172C17.39 7.76172 17.2811 7.7835 17.1796 7.82581C17.078 7.86811 16.9858 7.93011 16.9084 8.00822L10.7 14.2249L8.09171 11.6082C8.01127 11.5305 7.91632 11.4694 7.81227 11.4284C7.70823 11.3874 7.59713 11.3673 7.48531 11.3692C7.37349 11.3712 7.26315 11.3951 7.16058 11.4397C7.05802 11.4843 6.96524 11.5486 6.88754 11.6291C6.80984 11.7095 6.74875 11.8044 6.70774 11.9085C6.66674 12.0125 6.64663 12.1236 6.64856 12.2354C6.6505 12.3473 6.67444 12.4576 6.71902 12.5602C6.7636 12.6627 6.82794 12.7555 6.90837 12.8332L10.1084 16.0332C10.1858 16.1113 10.278 16.1733 10.3796 16.2156C10.4811 16.2579 10.59 16.2797 10.7 16.2797C10.8101 16.2797 10.919 16.2579 11.0205 16.2156C11.1221 16.1733 11.2142 16.1113 11.2917 16.0332L18.0917 9.23322C18.1763 9.15518 18.2438 9.06047 18.29 8.95506C18.3361 8.84964 18.36 8.7358 18.36 8.62072C18.36 8.50563 18.3361 8.3918 18.29 8.28638C18.2438 8.18096 18.1763 8.08625 18.0917 8.00822Z' fill='white'/%3E%3Cdefs%3E%3Cfilter id='filter0_d_215_450' x='0' y='0.75' width='25' height='25' filterUnits='userSpaceOnUse' color-interpolation-filters='sRGB'%3E%3CfeFlood flood-opacity='0' result='BackgroundImageFix'/%3E%3CfeColorMatrix in='SourceAlpha' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0' result='hardAlpha'/%3E%3CfeOffset dy='1.25'/%3E%3CfeGaussianBlur stdDeviation='1.25'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.05 0'/%3E%3CfeBlend mode='normal' in2='BackgroundImageFix' result='effect1_dropShadow_215_450'/%3E%3CfeBlend mode='normal' in='SourceGraphic' in2='effect1_dropShadow_215_450' result='shape'/%3E%3C/filter%3E%3CclipPath id='clip0_215_450'%3E%3Crect x='2.5' y='2' width='20' height='20' rx='10' fill='white'/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E%0A");
+                @apply bg-no-repeat bg-contain w-[1.625rem] h-[1.625rem] absolute left-[-0.25rem] top-0 bottom-0 my-auto;
+            }
+        }
+        &.no-points {
+            li {
+                @apply pl-0 mb-2;
+                &::before {
+                    @apply hidden;
+                }
+            }
+        }
+    }
+    .price {
+        @extend h4;
+        @apply mt-8 tracking-[-0.2px] md:mt-auto;
+    }
+    .btn {
+        @apply w-full mt-8 py-2;
+    }
+    &--white {
+        background: #fff;;
+        ul {
+            li {
+                &::before {
+                    background-image: url("data:image/svg+xml,%3Csvg width='25' height='26' viewBox='0 0 25 26' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cg filter='url(%23filter0_d_215_501)'%3E%3Cg clip-path='url(%23clip0_215_501)'%3E%3Ccircle cx='12.5' cy='12' r='9.375' fill='%237A7A7A' stroke='%237A7A7A' stroke-width='1.25'/%3E%3C/g%3E%3C/g%3E%3Cpath d='M18.0917 8.00822C18.0142 7.93011 17.9221 7.86811 17.8205 7.82581C17.719 7.7835 17.61 7.76172 17.5 7.76172C17.39 7.76172 17.2811 7.7835 17.1796 7.82581C17.078 7.86811 16.9858 7.93011 16.9084 8.00822L10.7 14.2249L8.09171 11.6082C8.01127 11.5305 7.91632 11.4694 7.81227 11.4284C7.70823 11.3874 7.59713 11.3673 7.48531 11.3692C7.37349 11.3712 7.26315 11.3951 7.16058 11.4397C7.05802 11.4843 6.96524 11.5486 6.88754 11.6291C6.80984 11.7095 6.74875 11.8044 6.70774 11.9085C6.66674 12.0125 6.64663 12.1236 6.64856 12.2354C6.6505 12.3473 6.67444 12.4576 6.71902 12.5602C6.7636 12.6627 6.82794 12.7555 6.90837 12.8332L10.1084 16.0332C10.1858 16.1113 10.278 16.1733 10.3796 16.2156C10.4811 16.2579 10.59 16.2797 10.7 16.2797C10.8101 16.2797 10.919 16.2579 11.0205 16.2156C11.1221 16.1733 11.2142 16.1113 11.2917 16.0332L18.0917 9.23322C18.1763 9.15518 18.2438 9.06047 18.29 8.95506C18.3361 8.84964 18.36 8.7358 18.36 8.62072C18.36 8.50563 18.3361 8.3918 18.29 8.28638C18.2438 8.18096 18.1763 8.08625 18.0917 8.00822Z' fill='white'/%3E%3Cdefs%3E%3Cfilter id='filter0_d_215_501' x='0' y='0.75' width='25' height='25' filterUnits='userSpaceOnUse' color-interpolation-filters='sRGB'%3E%3CfeFlood flood-opacity='0' result='BackgroundImageFix'/%3E%3CfeColorMatrix in='SourceAlpha' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0' result='hardAlpha'/%3E%3CfeOffset dy='1.25'/%3E%3CfeGaussianBlur stdDeviation='1.25'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.05 0'/%3E%3CfeBlend mode='normal' in2='BackgroundImageFix' result='effect1_dropShadow_215_501'/%3E%3CfeBlend mode='normal' in='SourceGraphic' in2='effect1_dropShadow_215_501' result='shape'/%3E%3C/filter%3E%3CclipPath id='clip0_215_501'%3E%3Crect x='2.5' y='2' width='20' height='20' rx='10' fill='white'/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E%0A");
+                }
+            }
+        }
+        .card-title {
+            @apply mb-[2.5rem] lg:mb-[2rem];
+        }
+    }
+}
+// ----- /PLANS CARD ----- //
+// 

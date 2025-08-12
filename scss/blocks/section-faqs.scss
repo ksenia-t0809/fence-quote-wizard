@@ -1,0 +1,15 @@
+// ----- SECTION FAQS ----- //
+.section-faqs {
+    @apply bg-primary text-white py-10 lg:pt-[7.188rem] lg:pb-[7.188rem];
+    .title {
+        @apply px-4 mb-12;
+        h2 {
+            @apply leading-8 lg:leading-[3.375rem];
+        }
+    }
+    .container {
+        @apply lg:max-w-[906px];
+    }
+}
+// ----- SECTION FAQS ----- //
+// 

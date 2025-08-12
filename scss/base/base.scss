@@ -1,0 +1,22 @@
+// ----- BASE ----- //
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+body {
+    @apply text-text text-base lg:tracking-[-0.1px];
+}
+.title {
+    @apply text-center mb-8 lg:mb-16;
+    p {
+        @apply leading-[1.188rem] tracking-[-0.2px] mt-[0.75rem] lg:mt-[0.5rem];
+    }
+}
+.page-wrap {
+    @apply overflow-hidden;
+}
+a {
+    transition: 0.4s;
+}
+// ----- /BASE ----- //
+// 

@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+// ----- BASE ----- //
+@import "base/base", "base/variables", "base/typography";
+
+// ----- COMPONENTS ----- //
+@import "components/buttons", "components/process-card", "components/benefits-card", "components/reviews-item", "components/plans-card",
+        "components/faqs-item";
+
+// ----- LAYOUTS ----- //
+@import "layouts/header", "layouts/footer";
+
+// ----- BLOCKS ----- //
+@import "blocks/section-banner", "blocks/section-process", "blocks/section-benefits", "blocks/section-reviews", "blocks/section-live-demo",
+        "blocks/section-plans", "blocks/section-faqs";

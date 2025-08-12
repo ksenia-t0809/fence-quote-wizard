@@ -1,0 +1,28 @@
+// ----- PROCESS CARD ----- //
+.process-card {
+    @apply relative rounded-[1rem] lg:rounded-[1.375rem] h-[21.25rem] md:h-[22.813rem] p-6 pb-6 pr-[4rem] lg:p-[1.75rem] lg:pb-[2.1rem] md:pr-6 flex flex-col justify-end items-start w-full;
+    .card-image {
+        @apply absolute inset-0 rounded-[1rem] lg:rounded-[1.375rem] z-[-1];
+        &::before {
+            content: '';
+            @apply absolute inset-[-1px] bg-white opacity-[0.9] rounded-[1rem] lg:rounded-[1.375rem];
+        }
+        img {
+            @apply w-full h-full object-cover rounded-[1rem] lg:rounded-[1.375rem];
+        }
+    }
+    .card-number {
+        @apply text-text text-[1.375rem] lg:text-[2rem] leading-[1.688rem] lg:leading-[2.375rem] font-bold mb-auto lg:min-w-[1rem] lg:text-center lg:ml-[0.75rem];
+    }
+    p {
+        @apply mb-0 leading-[1.188rem];
+    }
+    h3 {
+        @apply mb-2 capitalize lg:normal-case;
+    }
+    .card-content {
+        @apply lg:min-h-[7.625rem];
+    }
+}
+// ----- /PROCESS CARD ----- //
+// 

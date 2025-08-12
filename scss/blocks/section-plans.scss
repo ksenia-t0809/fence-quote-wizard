@@ -1,0 +1,21 @@
+// ----- SECTION PLANS ----- //
+.section-plans {
+    @apply pt-9 pb-10 lg:pt-[5.25rem] lg:pb-[4.688rem];
+    h2 {
+        @apply mb-[0.875rem];
+    }
+    .title {
+        @apply lg:mb-12;
+        p {
+            @apply lg:mt-0;
+        }
+        h6 {
+            @apply lg:mb-1;
+        }
+        h2 {
+            @apply lg:mb-1;
+        }
+    }
+}
+// ----- /SECTION PLANS ----- //
+// 

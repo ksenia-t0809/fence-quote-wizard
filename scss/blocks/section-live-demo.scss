@@ -1,0 +1,52 @@
+// ----- SECTION LIVE DEMO ----- //
+.section-live-demo {
+    @apply py-10 lg:pt-[5.25rem] lg:pb-[4.75rem];
+    .title {
+        @apply text-left pr-2 mb-10 lg:mr-[-1rem] lg:mb-[2.4rem];
+        h6 {
+            @apply lg:mb-4;
+        }
+        p {
+            @apply leading-[1.625rem] tracking-[0px] md:mt-0 md:mb-0 md:leading-[1.5rem];
+        }
+    }
+    h2 {
+        @apply leading-8 mb-[0.75rem] pr-12;
+        span {
+            @apply text-secondary;
+        }
+    }
+    .container {
+        @apply lg:px-8;
+    }
+    .live-demo-wrap {
+        @apply relative rounded-[0.188rem] lg:rounded-[0.5rem]; 
+        box-shadow: 0px 4.06969px 13.5656px rgba(0, 0, 0, 0.05);
+        &::before {
+            content: '';
+            @apply absolute inset-0 rounded-[0.188rem] lg:rounded-[0.5rem];
+            background: rgba(229, 229, 229, 0.64);
+        }
+        &::after {
+            content: '';
+            @apply absolute inset-0 backdrop-blur-[3px] rounded-[0.188rem] lg:rounded-[0.5rem] rounded-t-none;
+            mask-image: linear-gradient(to top, black 20%, transparent);
+            -webkit-mask-image: linear-gradient(to top, black 20%, transparent);
+        }
+        .btn {
+            box-shadow: 0px 13.2549px 44.183px rgba(0, 0, 0, 0.1);
+            @apply lg:leading-[1rem] lg:py-[1.125rem];
+            p {
+                @apply lg:text-base lg:font-normal lg:leading-[1rem] lg:mt-1;
+            }
+            .icon {
+                @apply w-[2.375rem] h-[2.375rem] mr-[0.625rem];
+            }
+        }
+        img {
+            @apply rounded-[0.188rem] lg:rounded-[0.5rem];
+        }
+    }
+}
+// ----- /SECTION LIVE DEMO ----- //
+// 
